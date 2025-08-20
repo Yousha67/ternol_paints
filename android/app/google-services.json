@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "926255577943",
+    "project_id": "ternolpaints",
+    "storage_bucket": "ternolpaints.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:926255577943:android:ab33cfe516cda043001c12",
+        "android_client_info": {
+          "package_name": "com.example.ternol_paints"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCVGs2GAxDB-GTruwkGdFLfl9zFLp8KAg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
